@@ -1,1 +1,1 @@
-print('Hi world') s
+print('Hi world') 
