@@ -1,2 +1,1 @@
-x=1
-print( x )
+print('Hi world') s
